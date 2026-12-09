@@ -1,0 +1,16 @@
+{
+  "nome": "Sylpf",
+  "arquivo_imagem": "avatar.png.jpeg",
+  "estilo": "Elfa jovem, cyber-fantasia, elegante e imponente",
+  "caracteristicas": {
+    "cabelo": "Longo, prateado com reflexos azuis",
+    "olhos": "Azuis brilhantes, tom neon suave",
+    "fisionomia": "Atlética, postura confiante e serena",
+    "asas": "Translúcidas, brilhantes, com efeito de água/luz",
+    "cor_principal": "Azul e prata com brilho neon"
+  },
+  "fundo": "Transparente",
+  "resolucao_original_ampliada": "6000x7995",
+  "resolucao_recomendada": "6000x7995",
+  "arquivo_original": "avatar_original.png.jpeg"
+}
